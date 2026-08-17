@@ -157,7 +157,7 @@ The platform's flagship reasoning engine employs 6 specialized AI agents running
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/epicure-ai.git
+git clone https://github.com/MuhammadDanish111222/epicure-ai.git
 cd epicure-ai
 
 # Create and activate virtual environment
